@@ -1,1 +1,78 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Шаблоны цветочных сайтов</title><link rel="stylesheet" href="style.css"><body class="directory"><main><h1>Шаблоны цветочных сайтов</h1><div class="directory-grid"><a href="gallery/"><img src="assets/images/9055981.jpg" alt=""><strong>Галерея букетов</strong><span>Фотографии крупным планом и запрос по выбранному букету</span></a><a href="shop/"><img src="assets/images/24987510.jpg" alt=""><strong>Цветочный магазин</strong><span>Компактный каталог, фильтры и корзина</span></a><a href="studio/"><img src="assets/images/27670902.jpg" alt=""><strong>Флористическая студия</strong><span>Подбор композиции по поводу и бюджету</span></a></div></main></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Дом лепестков. Авторские букеты и цветочные композиции в Санкт-Петербурге.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Дом лепестков · цветочная мастерская</title>
+  <link rel="icon" href="./assets/avatar.webp" type="image/webp">
+  <link rel="stylesheet" href="./hero-fonts.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./catalog.js" defer></script>
+  <script src="./storefront.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#catalog">Перейти к букетам</a>
+  <div class="sticky-header">
+    <header class="container header">
+      <a class="brand" href="#" aria-label="Дом лепестков, на главную">
+        <img class="salon-logo" src="./assets/avatar.webp" width="64" height="64" alt="">
+        <span><b>Дом лепестков</b><small>цветочная мастерская</small></span>
+      </a>
+      <nav aria-label="Основная навигация">
+        <a href="#catalog">Букеты</a>
+        <a href="#builder">Собрать свой</a>
+        <a href="#delivery">Доставка и оплата</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <span class="phone header-phone">+7 (000) 274-18-56</span>
+      <button class="cart-trigger" id="open-cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Zm4 0V5a3 3 0 0 1 6 0v2"/></svg><span>Корзина</span><b id="cart-count">0</b></button>
+    </header>
+  </div>
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <figure class="hero-backdrop"><img src="./assets/hero.webp" alt="" fetchpriority="high"></figure>
+      <div class="hero-copy">
+        <h1 id="hero-title">Цветы для ваших людей</h1>
+        <p class="hero-lead">Авторские букеты и композиции в Петербурге.</p>
+        <div class="hero-actions">
+          <a class="button" href="#catalog">Выбрать букет</a>
+          <span class="hero-or">или</span>
+          <a class="button secondary" href="#builder">Собрать свой</a>
+        </div>
+      </div>
+    </section>
+<div class="container service-strip"><span>Готовые букеты и свой состав</span><span>Доставка или самовывоз</span><span>Открытка с вашими словами</span></div>
+<section class="container catalog section" id="catalog"><div class="section-head"><div><p class="eyebrow">КОЛЛЕКЦИЯ МАСТЕРСКОЙ</p><h2>Букеты и композиции</h2></div></div><div class="catalog-controls"><div id="filters" class="filters" aria-label="Категории"></div><div class="catalog-tools"><fieldset class="price-filter"><legend>Цена: <output id="price-range-value" for="price-max">Загружаем…</output></legend><div class="price-ranges"><input id="price-max" type="range" min="0" max="0" step="1" value="0" disabled aria-label="Максимальная цена букета" aria-describedby="price-bounds"><div id="price-bounds" class="price-bounds"><span id="price-min-label"></span><span id="price-max-label"></span></div></div></fieldset><label class="sort-label">Сортировать <select id="sort"><option value="default">По умолчанию</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option></select></label></div></div><div class="product-grid" id="products"></div></section>
+<section class="builder-section" id="builder"><div class="container section"><div class="section-head"><div><p class="eyebrow">ЦВЕТЫ НА ВЫБОР</p><h2>Соберите свой букет</h2></div><p class="muted">Выберите цветы, упаковку и маленькое дополнение.<br>Мы посчитаем всё сразу.</p></div><div class="builder-layout"><div><div class="step-title"><span>1</span><h3>Начните с цветов</h3></div><div class="flower-grid" id="flowers"></div><p class="small muted">Цена указана за один стебель.</p><div class="builder-options"><label>2. Упаковка<select id="packaging"></select></label><label>3. Открытка<select id="greeting"></select></label></div></div><aside class="builder-summary"><span class="eyebrow">ВАШ СОСТАВ</span><h3>Ваш букет</h3><div id="builder-lines" aria-live="polite"></div><div class="total"><span>Стоимость букета</span><strong id="builder-total">0 ₽</strong></div><button class="button full" id="add-custom" disabled>Добавить в корзину</button><p class="small muted">Выберите хотя бы один цветок.</p></aside></div></div></section>
+    <section class="container section delivery" id="delivery">
+      <div><p class="eyebrow">ДОСТАВКА И ОПЛАТА</p><h2>Как получить цветы</h2></div>
+      <div class="info-columns">
+        <article><h3>Доставка по Петербургу</h3><p>По городу от 450 ₽. Доставляем с 11:00 до 20:00.</p><p class="muted">Время и стоимость зависят от адреса.</p></article>
+        <article><h3>Самовывоз</h3><p>Лепестковый переулок, 8<br>Ежедневно с 10:00 до 20:00</p></article>
+        <article><h3>Оплата</h3><p>Картой в мастерской или по ссылке после согласования заказа.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer id="contacts">
+    <div class="container footer-main">
+      <div>
+        <a class="brand footer-brand" href="#"><img class="salon-logo" src="./assets/avatar.webp" width="64" height="64" alt=""><span><b>Дом лепестков</b><small>цветочная мастерская</small></span></a>
+      </div>
+      <div>
+        <p class="eyebrow">АДРЕС</p>
+        <p>Санкт-Петербург, Лепестковый переулок, 8</p>
+        <p>Ежедневно с 10:00 до 20:00</p>
+      </div>
+      <div>
+        <p class="eyebrow">КОНТАКТЫ</p>
+        <p>+7 (000) 274-18-56</p>
+        <p>hello@dom-lepestkov.example</p>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Дом лепестков</span></div>
+  </footer>
+<dialog id="modal" aria-labelledby="modal-title"><div class="modal-head"><h2 id="modal-title"></h2><button class="icon-button" id="close-modal" aria-label="Закрыть окно">×</button></div><div id="modal-body"></div></dialog><div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
