@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Галерея букетов</title><link rel="stylesheet" href="../style.css"><script type="module" src="../demo.js"></script></head>
+<body data-variant="gallery"><header class="gallery-head"><a class="wordmark" href="./">Галерея<br>букетов</a><nav aria-label="Разделы"><a href="#catalog">Коллекция</a><a href="#contact">Связь</a></nav><button data-open>Написать флористу</button></header>
+<main><section class="gallery-hero"><div><p class="kicker">Сезонная коллекция</p><h1>У цветов<br>свой язык</h1><a href="#catalog">Смотреть коллекцию ↓</a></div><img src="../assets/images/9055981.jpg" alt="Пышный букет в розовых тонах" fetchpriority="high"></section>
+<section id="catalog"><h2>Коллекция букетов</h2><div id="products"></div></section></main>
+<footer id="contact"><p class="wordmark">Галерея букетов</p><div><a href="#catalog">Вся коллекция ↑</a><p>Состав и наличие можно уточнить у флориста.</p></div></footer>
+<dialog aria-labelledby="selected-name"><form><button type="button" class="close" data-close aria-label="Закрыть">×</button><h2 id="selected-name">Связаться с флористом</h2><input name="selection" type="hidden"><label>Ваше имя<input name="name" autocomplete="name" required></label><label>Телефон или ник в Telegram<input name="contact" required></label><label>Что хотите уточнить?<textarea name="question" rows="3"></textarea></label><button type="submit">Оставить запрос</button><p role="status"></p></form></dialog></body></html>
